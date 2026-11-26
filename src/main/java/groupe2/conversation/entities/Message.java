@@ -21,6 +21,9 @@ public class Message {
     @ManyToOne
     @JoinColumn(name = "conversationId")
     private Conversation conversation;
+    @OneToMany
+    @JoinColumn(name = "messageReceiptId")
+    private MessageReceipt messageReceipt;
     private UUID senderId;
     private String content;
     private MessageType type;
