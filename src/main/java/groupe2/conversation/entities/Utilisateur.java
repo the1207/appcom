@@ -19,6 +19,15 @@ public class Utilisateur {
     @OneToMany
     @JoinColumn(name="ConversationMemberId")
     private ConversationMember conversationMember;
+    @OneToMany
+    @JoinColumn(name = "contactId")
+    private Contact contact;
+    @OneToMany
+    @JoinColumn(name="MessageReceiptId")
+    private MessageReceipt messageReceipt;
+    @OneToMany
+    @JoinColumn(name = "SyncQueueId")
+    private SyncQueue syncQueue;
     private String username;
     private String displayname;
     private String email;

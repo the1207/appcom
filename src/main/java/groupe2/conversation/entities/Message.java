@@ -24,6 +24,15 @@ public class Message {
     @OneToMany
     @JoinColumn(name = "messageReceiptId")
     private MessageReceipt messageReceipt;
+    @OneToMany
+    @JoinColumn(name = "Attachment")
+    private MessageAttachment messageAttachment;
+    @OneToMany
+    @JoinColumn(name = "NotificationId")
+    private Notifications notifications;
+    @OneToMany
+    @JoinColumn(name = "SyncQueueId")
+    private SyncQueue syncQueue;
     private UUID senderId;
     private String content;
     private MessageType type;

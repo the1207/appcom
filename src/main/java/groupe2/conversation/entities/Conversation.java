@@ -19,11 +19,14 @@ public class Conversation {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     @OneToMany
-    @JoinColumn(name = "ConversationGroupID")
+    @JoinColumn(name = "ConversationMemberID")
     private ConversationMember conversationMember;
     @OneToMany
     @JoinColumn(name = "MessageId")
     private Message message;
+    @OneToMany
+    @JoinColumn(name = "groupId")
+    private Group group;
     private ConversationType type;
     private String name;
     private String description;
